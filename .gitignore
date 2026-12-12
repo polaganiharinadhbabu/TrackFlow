@@ -1,0 +1,17 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Frontend dependencies
+node_modules/
+dist/
+
+# Python virtual environments
+.venv/
+venv/
+
+# Testing files
+.pytest_cache/
+.coverage
+htmlcov/
